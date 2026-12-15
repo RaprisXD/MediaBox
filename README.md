@@ -19,6 +19,6 @@ pkg install ffmpeg -y
 pkg install git -y
 pip install yt-dlp
 pip install requests
-git clone [https://github.com/RaprisXD/Yt-Player](https://github.com/RaprisXD/Yt-Player)
+git clone https://github.com/RaprisXD/Yt-Player
 cd Yt-Player
 python run.py
