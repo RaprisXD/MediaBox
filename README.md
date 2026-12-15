@@ -20,6 +20,8 @@ pkg install ffmpeg -y
 pkg install git -y
 pip install yt-dlp
 pip install requests
+pip install mutagen
+pip install pillow
 git clone https://github.com/RaprisXD/Yt-Player
 cd Yt-Player
 python run.py
