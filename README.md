@@ -22,6 +22,6 @@ pip install yt-dlp
 pip install requests
 pip install mutagen
 pip install pillow
-git clone https://github.com/RaprisXD/Yt-Player
-cd Yt-Player
+git clone https://github.com/RaprisXD/MediaBox
+cd MediaBox
 python run.py
