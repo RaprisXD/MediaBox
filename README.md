@@ -5,25 +5,20 @@
 Ini script buat play audio YouTube via termux, ya gada iklan dah. Ini opsi kalo gapunya yt premium wkwkwk
 
 
+## Instalasi & Cara Menjalankan
 
-copas ini ke termux :
+> **Catatan:** Pastikan Anda menjalankan perintah di direktori utama Termux (`cd ~`), jangan di penyimpanan internal (`/sdcard`), serta menggunakan **Python 3.14**.
 
+```bash
+cd ~
 pkg update
-
 pkg upgrade -y
-
 pkg install python -y
-
 pkg install mpv -y
-
 pkg install ffmpeg -y
-
 pkg install git -y
-
 pip install yt-dlp
-
 pip install requests
-
-git clone https://github.com/RaprisXD/Yt-Player
-
+git clone [https://github.com/RaprisXD/Yt-Player](https://github.com/RaprisXD/Yt-Player)
+cd Yt-Player
 python run.py
