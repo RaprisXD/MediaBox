@@ -41,6 +41,4 @@ cd MediaBox
 git pull
 ```
 
-<img width="1080" height="2400" alt="1000421351" src="https://github.com/user-attachments/assets/485997b2-08bc-4bb3-b6ee-ee353545626e" />
-<img width="1080" height="2400" alt="1000420925" src="https://github.com/user-attachments/assets/53eac8c6-f795-40db-9d7d-122c32f48596" />
-<img width="1080" height="2400" alt="1000420924" src="https://github.com/user-attachments/assets/d97a99c3-27bd-408b-bd0d-721048a475a1" />
+<img width="1080" height="1920" alt="1000425533" src="https://github.com/user-attachments/assets/5aee7fda-c84c-40f6-ab74-d62a575a2038" />
